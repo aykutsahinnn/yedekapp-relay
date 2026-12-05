@@ -52,6 +52,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;b
   var code = q.get('code');
   var error = q.get('error');
 
+  if (!state && !code && !error) { return fail('YedekApp: WordPress yedekleme eklentisinin Google Drive bağlantı sayfasıdır. Yalnızca bağlantı sırasında otomatik kullanılır. Gizlilik politikası: privacy.html'); }
   if (!state) { return fail('Geçersiz istek: state parametresi eksik.'); }
   var data;
   try { data = decodeState(state); } catch (e) { return fail('Geçersiz istek: state çözülemedi.'); }
